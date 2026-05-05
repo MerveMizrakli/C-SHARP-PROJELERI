@@ -1,0 +1,11 @@
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\bin\Debug\ucus_rez_uyg.exe.config
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\bin\Debug\ucus_rez_uyg.exe
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\bin\Debug\ucus_rez_uyg.pdb
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.csproj.AssemblyReference.cache
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.csproj.SuggestedBindingRedirects.cache
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.Form1.resources
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.Properties.Resources.resources
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.csproj.GenerateResource.cache
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.csproj.CoreCompileInputs.cache
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.exe
+C:\Users\excalibur\Desktop\c sharp kod\ucus_rez_uyg\obj\Debug\ucus_rez_uyg.pdb

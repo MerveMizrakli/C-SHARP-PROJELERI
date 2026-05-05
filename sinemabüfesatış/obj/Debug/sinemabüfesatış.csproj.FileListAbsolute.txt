@@ -1,0 +1,11 @@
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\bin\Debug\sinemabüfesatış.exe.config
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\bin\Debug\sinemabüfesatış.exe
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\bin\Debug\sinemabüfesatış.pdb
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.csproj.AssemblyReference.cache
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.csproj.SuggestedBindingRedirects.cache
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.Form1.resources
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.Properties.Resources.resources
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.csproj.GenerateResource.cache
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.csproj.CoreCompileInputs.cache
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.exe
+C:\Users\excalibur\Desktop\c sharp kod\sinemabüfesatış\obj\Debug\sinemabüfesatış.pdb
